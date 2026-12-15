@@ -13,6 +13,6 @@ src = src.replace("✓ Saved to the cloud", "✓ Saved on this device")
 head = ('<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png">'
         '<link rel="icon" type="image/png" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">'
         '<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Workout">'
-        '<meta name="theme-color" content="#111827">')
+        '<meta name="theme-color" content="#0e0d12">')
 src = src.replace("<head>", "<head>"+head, 1)
 out.write_text(src, encoding="utf-8"); print("wrote", out, len(src))
